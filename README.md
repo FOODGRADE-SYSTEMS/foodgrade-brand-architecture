@@ -1,4 +1,3 @@
-# foodgrade-brand-architecture
 # BRAND_ARCHITECTURE.md
 
 # FOODGRADE Brand Architecture
